@@ -1,0 +1,9 @@
+{
+  "name": "Prime Chat",
+  "description": "A black and white OS style real-time chat application with oval buttons.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

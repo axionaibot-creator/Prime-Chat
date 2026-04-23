@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #000000;
+  --color-bg-surface1: #0A0A0A;
+  --color-bg-surface2: #141414;
+  --color-bg-surface3: #1A1A1A;
+  --color-bg-card: #0A0A0A;
+  --color-border: #222222;
+  
+  --color-accent-primary: #FFFFFF;
+  --color-accent-secondary: #E5E5E5;
+  
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #CCCCCC;
+  --color-text-muted: #888888;
+  
+  --color-status-online: #FFFFFF;
+  --color-status-warning: #AAAAAA;
+  --color-status-danger: #FFFFFF;
+
+  --font-brand: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-ui: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-primary text-text-primary font-ui antialiased overflow-hidden selection:bg-white selection:text-black;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply text-white;
+  }
+  
+  .bg-gradient-accent {
+    @apply bg-white text-black;
+  }
+
+  .glass-panel {
+    @apply bg-black/50 backdrop-blur-[20px] border border-white/10 rounded-full;
+  }
+
+  .shadow-glow-cyan {
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+  }
+
+  .shadow-glow-cyan-hover:hover {
+    box-shadow: 0 6px 15px rgba(255, 255, 255, 0.15);
+  }
+  
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: transparent;
+}
